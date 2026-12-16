@@ -2,7 +2,7 @@ name: Update job board
 
 on:
   schedule:
-    - cron: "17 11 * * *"   # every day at 11:17 UTC (5:17 AM Chicago)
+        - cron: "17 4 * * *"   # 10:17 PM Chicago in winter, 11:17 PM in summer
   workflow_dispatch: {}      # lets you run it by hand from the Actions tab
 
 permissions:
