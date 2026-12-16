@@ -67,7 +67,7 @@ def load_companies():
             status = (row.get("status") or "").lower()
             if country.lower() not in allowed:
                 continue
-            if any(w in status for w in ("defunct", "acquired", "closed", "dead", "shut")):
+            if any(w in status for w in ("defunct", "acquired", "closed", "dead", "shut", "dormant")):
                 continue
             out.append({
                 "name": (row.get("name") or "").strip(),
