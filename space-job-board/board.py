@@ -402,7 +402,7 @@ def write_outputs(state, boards, failures):
               ["first_seen", "posted", "company", "title", "location", "country", "url", "id"])
     week = (dt.date.today() - dt.timedelta(days=7)).isoformat()
     lines = [
-        "# Aerospace Startup Engineering Internships (US + Western Europe)",
+        "# Aerospace & Hard-Tech Engineering Internships (US + Western Europe)",
         "",
         f"Updated {TODAY} UTC. {len(live)} open internships from {boards} company job boards.",
         "Jobs marked NEW were posted in the last 7 days (by the company's posted date; when a job site gives no date, the day this board first saw it).",
@@ -418,7 +418,7 @@ def write_outputs(state, boards, failures):
     lines += [
         "",
         "## Sources",
-        "Company list: Space Bandits space startup dataset, https://www.spacebandits.io/data (free with attribution), plus a hand-picked list of aircraft and drone companies (data/extra_companies.csv).",
+        "Company list: Space Bandits space startup dataset, https://www.spacebandits.io/data (free with attribution), plus a hand-picked list of aircraft, drone, robotics, energy, EV and quantum-hardware companies (data/extra_companies.csv).",
         "Jobs: each company's public job board (Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Recruitee, Personio, BambooHR).",
     ]
     if failures:
