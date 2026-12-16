@@ -400,7 +400,7 @@ def write_outputs(state, boards, failures):
         "|---|---|---|---|---|---|",
     ]
     for j in live:
-        new = "NEW" if j.get("first_seen", "") >= week else ""
+        new = "NEW" if (j.get("posted") or j.get("first_seen", "")) >= week else ""
         title = j["title"].replace("|", "/")
         loc = (j.get("location") or j.get("country", "")).replace("|", "/")
         lines.append(f"| {new} | {j['company']} | [{title}]({j['url']}) | {loc} | {j.get('posted') or ''} | {j.get('first_seen', '')} |")
