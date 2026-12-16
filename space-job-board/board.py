@@ -310,10 +310,19 @@ def has_any(text, words):
     return any(w.lower() in t for w in words)
 
 
+def has_word(text, words):
+    """Whole-word match, so 'intern' doesn't match 'International'."""
+    t = text.lower()
+    return any(re.search(r"(?<![a-z])" + re.escape(w.lower()) + r"(?![a-z])", t) for w in words)
+
+
 def keep(job):
     title = job["title"]
     blob = f"{title} {job.get('commitment', '')}"
-    if not has_any(blob, CFG["internship_keywords"]):
+    if not has_word(blob, CFG["internship_keywords"]):
+        return False
+    t = title.lower()
+    if has_any(title, CFG.get("off_season_keywords", [])) and "summer" not in t:
         return False
     if has_any(title, CFG["exclude_keywords"]):
         return False

@@ -123,21 +123,20 @@
   ],
   "internship_keywords": [
     "intern",
+    "interns",
     "internship",
+    "internships",
     "co-op",
     "coop",
     "co op",
     "summer 2027",
-    "student",
-    "werkstudent",
     "praktikum",
     "praktikant",
     "stagiaire",
-    "stage ",
     "trainee",
-    "thesis",
     "placement",
-    "industrial placement"
+    "industrial placement",
+    "thesis"
   ],
   "include_keywords": [
     "mechanical",
@@ -224,7 +223,16 @@
     "logistics coordinator",
     "facilities",
     "ehs",
-    "quality inspector"
+    "quality inspector",
+    "senior",
+    "staff",
+    "principal",
+    "lead,",
+    "technician",
+    "welder",
+    "specialist",
+    "manager",
+    "director"
   ],
   "drop_after_missing_runs": 2,
   "us_state_codes": [
@@ -308,5 +316,13 @@
     "tel aviv",
     "sydney",
     "tokyo"
+  ],
+  "off_season_keywords": [
+    "spring 2027",
+    "winter 2027",
+    "fall 2027",
+    "autumn 2027",
+    "january 2027 start",
+    "12 months"
   ]
 }
