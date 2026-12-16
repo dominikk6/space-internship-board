@@ -171,7 +171,15 @@
     "engineering",
     "rocket",
     "robotics",
-    "materials"
+    "materials",
+    "airframe",
+    "aircraft",
+    "uav",
+    "uas",
+    "drone",
+    "evtol",
+    "rotor",
+    "wing"
   ],
   "exclude_keywords": [
     "software",
@@ -324,5 +332,6 @@
     "autumn 2027",
     "january 2027 start",
     "12 months"
-  ]
+  ],
+  "extra_companies_csv": "data/extra_companies.csv"
 }

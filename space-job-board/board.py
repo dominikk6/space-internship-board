@@ -76,6 +76,17 @@ def load_companies():
                 "country": country,
                 "sector": (row.get("primary_sector") or "").strip(),
             })
+    extra = os.path.join(ROOT, CFG.get("extra_companies_csv", ""))
+    if CFG.get("extra_companies_csv") and os.path.exists(extra):
+        have = {c["name"].lower() for c in out}
+        with open(extra, newline="", encoding="utf-8-sig") as f:
+            for row in csv.DictReader(f):
+                name = (row.get("name") or "").strip()
+                country = (row.get("country") or "").strip()
+                if not name or name.lower() in have or country.lower() not in allowed:
+                    continue
+                out.append({"name": name, "slug": "", "website": (row.get("website") or "").strip(),
+                            "country": country, "sector": (row.get("sector") or "").strip()})
     return out
 
 
@@ -386,15 +397,15 @@ def cmd_fetch():
 
 def write_outputs(state, boards, failures):
     live = [dict(id=k, **v) for k, v in state["jobs"].items() if v.get("missing", 0) == 0]
-    live.sort(key=lambda j: (j.get("first_seen", ""), j.get("posted", "")), reverse=True)
+    live.sort(key=lambda j: (j.get("posted") or j.get("first_seen", "")), reverse=True)
     write_csv(os.path.join(ROOT, "jobs.csv"), live,
               ["first_seen", "posted", "company", "title", "location", "country", "url", "id"])
     week = (dt.date.today() - dt.timedelta(days=7)).isoformat()
     lines = [
-        "# Space Startup Engineering Internships (US + Western Europe)",
+        "# Aerospace Startup Engineering Internships (US + Western Europe)",
         "",
         f"Updated {TODAY} UTC. {len(live)} open internships from {boards} company job boards.",
-        "Jobs marked NEW were first seen in the last 7 days. `Posted` comes from the company's job site when it gives one.",
+        "Jobs marked NEW were posted in the last 7 days (by the company's posted date; when a job site gives no date, the day this board first saw it).",
         "",
         "| | Company | Role | Location | Posted | First seen |",
         "|---|---|---|---|---|---|",
@@ -407,7 +418,7 @@ def write_outputs(state, boards, failures):
     lines += [
         "",
         "## Sources",
-        "Company list: Space Bandits space startup dataset, https://www.spacebandits.io/data (free with attribution).",
+        "Company list: Space Bandits space startup dataset, https://www.spacebandits.io/data (free with attribution), plus a hand-picked list of aircraft and drone companies (data/extra_companies.csv).",
         "Jobs: each company's public job board (Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Recruitee, Personio, BambooHR).",
     ]
     if failures:
