@@ -5,7 +5,7 @@ Builds a list of engineering internships at the space startups in the
 Space Bandits dataset (https://www.spacebandits.io/data) plus the companies
 in data/extra_companies.csv, filtered to the US and Western Europe.
 Supported job sites: Greenhouse, Lever, Ashby, Workable, SmartRecruiters,
-Recruitee, Personio, BambooHR and Workday.
+Recruitee, Personio, BambooHR, Workday and Eightfold.
 
 Commands:
   python board.py detect   # find each company's job site (ATS) -> data/ats_map.csv
@@ -142,13 +142,68 @@ def find_workday(text):
     return None
 
 
-def find_ats_in_text(text):
+def find_eightfold(text, page_url=""):
+    """Eightfold career sites: slug is "host|domain", e.g. "jobs.northropgrumman.com|ngc.com"."""
+    m = re.search(r"([a-z0-9-]+\.eightfold\.ai)/careers[^\"' ]*?[?&]domain=([a-z0-9.-]+)", text, re.I)
+    if m:
+        return "eightfold", f"{m.group(1).lower()}|{m.group(2).lower()}"
+    if page_url and re.search(r"eightfold", text, re.I):
+        d = re.search(r"[\"']domain[\"']\s*:\s*[\"']([a-z0-9.-]+\.[a-z]{2,})[\"']", text, re.I) \
+            or re.search(r"[?&]domain=([a-z0-9.-]+\.[a-z]{2,})", text, re.I)
+        if d:
+            return "eightfold", f"{urlparse(page_url).netloc.lower()}|{d.group(1).lower()}"
+    return None
+
+
+def find_ats_in_text(text, page_url=""):
+    text = html.unescape(text).replace("\\/", "/")
     for ats, pat in ATS_PATTERNS:
         for m in re.finditer(pat, text):
             slug = m.group(1).strip("/").split("?")[0]
             if slug and slug.lower() not in SKIP_SLUGS:
                 return ats, slug
-    return find_workday(text)
+    return find_workday(text) or find_eightfold(text, page_url)
+
+
+# Job systems the board can't read yet. Noted in ats_map.csv so they're easy to spot.
+UNSUPPORTED_MARKERS = [
+    ("taleo", r"taleo\.net"), ("icims", r"icims\.com"), ("oracle", r"oraclecloud\.com/hcmUI"),
+    ("successfactors", r"successfactors|jobs2web|sapsf"), ("avature", r"avature"),
+    ("brassring", r"brassring"), ("jobvite", r"jobvite\.com"), ("ukg", r"ultipro|ukg\.net"),
+    ("radancy", r"radancy|tmpwebeng"), ("phenom", r"phenompeople"), ("eightfold", r"eightfold"),
+]
+
+
+def unsupported_marker(text):
+    for name, pat in UNSUPPORTED_MARKERS:
+        if re.search(pat, text, re.I):
+            return name
+    return ""
+
+
+def job_links(base, text, limit=3):
+    """Links that look like single job pages; big companies put the real Apply link there."""
+    out = []
+    for href in re.findall(r'href=["\']([^"\']+)["\']', text, flags=re.I):
+        if re.search(r"/jobs?/[^\s\"'#]*\d{3,}", href, re.I):
+            u = urljoin(base, href)
+            if u not in out:
+                out.append(u)
+        if len(out) >= limit:
+            break
+    return out
+
+
+def phenom_search_pages(url, text):
+    """Phenom career sites list Apply links (often Workday) on their search page."""
+    if "phenom" not in text.lower():
+        return []
+    pu = urlparse(url)
+    origin = f"{pu.scheme}://{pu.netloc}"
+    m = re.match(r"/([a-z]{2,6})/([a-z]{2})(?:/|$)", pu.path)
+    prefixes = [f"/{m.group(1)}/{m.group(2)}"] if m else []
+    prefixes += [p for p in ("/us/en", "/global/en") if p not in prefixes]
+    return [f"{origin}{p}/search-results?keywords=intern" for p in prefixes]
 
 
 def careers_links(base, text):
@@ -191,38 +246,79 @@ def probe(ats, slug):
 
 
 def detect_one(c):
+    """Returns (ats, slug, found_via) or (None, None, note)."""
     site = c["website"]
     if site and not site.startswith("http"):
         site = "https://" + site
-    if site:
-        r = get(site)
-        if r is not None and r.ok:
-            hit = find_ats_in_text(r.text)
-            if hit:
-                return hit + ("homepage",)
-            for link in careers_links(r.url, r.text):
-                r2 = get(link)
-                if r2 is not None and r2.ok:
-                    hit = find_ats_in_text(r2.url + " " + r2.text)
-                    if hit:
-                        return hit + ("careers page",)
-                    for inner in careers_links(r2.url, r2.text):
-                        r3 = get(inner)
-                        if r3 is not None and r3.ok:
-                            hit = find_ats_in_text(r3.url + " " + r3.text)
-                            if hit:
-                                return hit + ("careers subpage",)
-        for path in ("/careers", "/jobs", "/careers/", "/join-us", "/company/careers"):
-            r = get(urljoin(site, path))
-            if r is not None and r.ok:
-                hit = find_ats_in_text(r.url + " " + r.text)
+    seen, markers = set(), []
+
+    def fetch(url):
+        if url in seen or len(seen) >= 30:
+            return None
+        seen.add(url)
+        r = get(url)
+        return r if r is not None and r.ok else None
+
+    def examine(r, label):
+        text = r.url + " " + r.text
+        hit = find_ats_in_text(text, r.url)
+        if hit:
+            return hit + (label,)
+        m = unsupported_marker(text)
+        if m:
+            markers.append(m)
+        for link in phenom_search_pages(r.url, text):
+            r2 = fetch(link)
+            if r2 is not None:
+                hit = find_ats_in_text(r2.url + " " + r2.text, r2.url)
                 if hit:
-                    return hit + (path,)
+                    return hit + (label + " search",)
+                for jl in job_links(r2.url, r2.text):
+                    r3 = fetch(jl)
+                    if r3 is not None:
+                        hit = find_ats_in_text(r3.url + " " + r3.text, r3.url)
+                        if hit:
+                            return hit + (label + " job page",)
+                break
+        for jl in job_links(r.url, r.text):
+            r2 = fetch(jl)
+            if r2 is not None:
+                hit = find_ats_in_text(r2.url + " " + r2.text, r2.url)
+                if hit:
+                    return hit + (label + " job page",)
+        return None
+
+    if site:
+        r = fetch(site)
+        if r is not None:
+            hit = examine(r, "homepage")
+            if hit:
+                return hit
+            for link in careers_links(r.url, r.text):
+                r2 = fetch(link)
+                if r2 is not None:
+                    hit = examine(r2, "careers page")
+                    if hit:
+                        return hit
+                    for inner in careers_links(r2.url, r2.text):
+                        r3 = fetch(inner)
+                        if r3 is not None:
+                            hit = examine(r3, "careers subpage")
+                            if hit:
+                                return hit
+        for path in ("/careers", "/jobs", "/careers/", "/join-us", "/company/careers"):
+            r = fetch(urljoin(site, path))
+            if r is not None:
+                hit = examine(r, path)
+                if hit:
+                    return hit
     for slug in guess_slugs(c["name"]):
         for ats in ("greenhouse", "lever", "ashby"):
             if probe(ats, slug):
                 return ats, slug, "name guess"
-    return None
+    if markers:
+        return None, None, "unsupported: " + markers[0]
+    return None, None, ""
 
 
 def read_csv(path):
@@ -251,10 +347,9 @@ def cmd_detect(recheck_days=30):
             if prev.get("ats") or age < recheck_days:
                 rows.append(prev)
                 continue
-        hit = detect_one(c)
+        ats, slug, via = detect_one(c)
         row = {"name": c["name"], "country": c["country"], "website": c["website"],
-               "ats": hit[0] if hit else "", "slug": hit[1] if hit else "",
-               "found_via": hit[2] if hit else "", "checked": TODAY}
+               "ats": ats or "", "slug": slug or "", "found_via": via, "checked": TODAY}
         print(f"[{i}/{len(companies)}] {c['name']}: {row['ats'] or 'not found'} {row['slug']}", flush=True)
         rows.append(row)
     write_csv(ATS_MAP, rows, ["name", "country", "website", "ats", "slug", "found_via", "checked"])
@@ -265,7 +360,8 @@ def cmd_detect(recheck_days=30):
 # ---------------------------------------------------------------- fetching jobs
 
 WORKDAY_SEARCHES = ("intern", "internship", "co-op")
-WORKDAY_MAX_PAGES = 15  # 20 jobs per page per search term
+WORKDAY_FULL_LIST_MAX = 3000   # boards up to this size are read in full
+WORKDAY_INTERN_FACET = re.compile(r"intern|co-?op|student|trainee|seasonal", re.I)
 
 
 def workday_posted(text):
@@ -282,27 +378,62 @@ def workday_posted(text):
     return ""
 
 
+def workday_intern_facets(facets):
+    """{facetParameter: [ids]} for facet values like 'Intern (Fixed Term)' or 'Co-op'."""
+    out = {}
+
+    def walk(items):
+        for f in items or []:
+            param = f.get("facetParameter", "")
+            if "location" in param.lower():
+                continue
+            for v in f.get("values") or []:
+                if v.get("values"):
+                    walk([v])
+                elif WORKDAY_INTERN_FACET.search(v.get("descriptor", "")) and v.get("id"):
+                    out.setdefault(param, []).append(v["id"])
+    walk(facets)
+    return out
+
+
 def fetch_workday(slug):
     host, tenant, site = slug.split("|")
     api = f"https://{host}/wday/cxs/{tenant}/{site}"
     public = f"https://{host}/{site}" if "myworkdayjobs" in host else f"https://{host}/recruiting/{tenant}/{site}"
+
+    def query(applied=None, text=""):
+        return post_json(f"{api}/jobs", {"appliedFacets": applied or {}, "limit": 20,
+                                         "offset": 0, "searchText": text})
+
+    first = query()
+    if first is None:
+        raise RuntimeError("Workday board did not answer")
+    if (first.get("total") or 0) <= WORKDAY_FULL_LIST_MAX:
+        plans = [({}, "")]           # small enough: read every job
+    else:                            # large board: intern filters, then keyword searches
+        plans = [({p: ids}, "") for p, ids in workday_intern_facets(first.get("facets")).items()]
+        plans += [({}, t) for t in WORKDAY_SEARCHES]
+
     found = {}
-    for term in WORKDAY_SEARCHES:
-        for page in range(WORKDAY_MAX_PAGES):
-            data = post_json(f"{api}/jobs", {"appliedFacets": {}, "limit": 20,
-                                             "offset": page * 20, "searchText": term})
+    for applied, text in plans:
+        offset, total = 0, None
+        while offset < WORKDAY_FULL_LIST_MAX:
+            data = post_json(f"{api}/jobs", {"appliedFacets": applied, "limit": 20,
+                                             "offset": offset, "searchText": text})
             if data is None:
-                if page == 0 and term == WORKDAY_SEARCHES[0]:
-                    raise RuntimeError("Workday board did not answer")
                 break
+            if total is None:        # Workday only reports the total on the first page
+                total = data.get("total") or 0
             posts = data.get("jobPostings") or []
             for j in posts:
                 path = j.get("externalPath") or ""
                 if path and path not in found:
                     found[path] = j
-            if len(posts) < 20 or (page + 1) * 20 >= (data.get("total") or 0):
+            offset += 20
+            if not posts or offset >= total:
                 break
-            time.sleep(0.3)
+            time.sleep(0.25)
+
     jobs = []
     for path, j in found.items():
         title = j.get("title", "")
@@ -322,8 +453,58 @@ def fetch_workday(slug):
     return jobs
 
 
-def strip_html(s):
-    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s or ""))).strip()
+EIGHTFOLD_SEARCHES = ("intern", "co-op")
+
+
+def fetch_eightfold(slug):
+    host, domain = slug.split("|")
+    jobs, seen = [], set()
+
+    def add(jid, title, locs, url, ts):
+        if jid in seen:
+            return
+        seen.add(jid)
+        posted = dt.datetime.fromtimestamp(ts, dt.timezone.utc).date().isoformat() if ts else ""
+        jobs.append({"id": f"ef-{domain}-{jid}", "title": title, "location": "; ".join(l for l in locs if l),
+                     "url": urljoin(f"https://{host}", url or ""), "posted": posted})
+
+    for term in EIGHTFOLD_SEARCHES:
+        start, count = 0, None
+        while start < 1000:
+            r = get(f"https://{host}/api/pcsx/search",
+                    params={"domain": domain, "query": term, "location": "", "start": start})
+            try:
+                data = r.json() if r is not None and r.ok else None
+            except ValueError:
+                data = None
+            if data is not None:
+                data = data.get("data", data)
+                positions = data.get("positions") or []
+                for p in positions:
+                    add(p.get("id"), p.get("name", ""), p.get("standardizedLocations") or p.get("locations") or [],
+                        p.get("positionUrl") or f"/careers/job/{p.get('id')}", p.get("postedTs") or p.get("creationTs"))
+            else:                    # older Eightfold sites
+                r = get(f"https://{host}/api/apply/v2/jobs",
+                        params={"domain": domain, "query": term, "start": start, "num": 10})
+                try:
+                    data = r.json() if r is not None and r.ok else None
+                except ValueError:
+                    data = None
+                if data is None:
+                    if start == 0 and term == EIGHTFOLD_SEARCHES[0]:
+                        raise RuntimeError("Eightfold board did not answer")
+                    break
+                positions = data.get("positions") or []
+                for p in positions:
+                    add(p.get("id"), p.get("name", ""), p.get("locations") or [p.get("location", "")],
+                        p.get("canonicalPositionUrl") or f"/careers/job/{p.get('id')}", p.get("t_create"))
+            if count is None:
+                count = data.get("count") or 0
+            start += 10
+            if not positions or start >= count:
+                break
+            time.sleep(0.25)
+    return jobs
 
 
 def fetch_company(ats, slug):
@@ -331,6 +512,8 @@ def fetch_company(ats, slug):
     jobs = []
     if ats == "workday":
         return fetch_workday(slug)
+    if ats == "eightfold":
+        return fetch_eightfold(slug)
     if ats == "greenhouse":
         r = get(f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs")
         for j in (r.json().get("jobs", []) if r is not None and r.ok else []):
