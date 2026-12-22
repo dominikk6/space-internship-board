@@ -50,19 +50,9 @@ Example Space,greenhouse,examplespace
 ```
 
 `ats` is one of: greenhouse, lever, ashby, workable, smartrecruiters,
-recruitee, personio, bamboohr, workday. The `slug` is the company's name in that site's
-link, e.g. `jobs.ashbyhq.com/`**`examplespace`**.
-
-For Workday, open any of the company's job links and copy three parts of the
-address into the slug, separated by `|`:
-`https://`**`boeing.wd1.myworkdayjobs.com`**`/`**`EXTERNAL_CAREERS`**`/job/...`
-becomes `boeing.wd1.myworkdayjobs.com|boeing|EXTERNAL_CAREERS` (host, the
-first word of the host, then the site name). Many big companies show jobs on
-their own careers page and only send you to Workday when you click Apply, so
-look at the Apply link's address.
-
-Companies on other job sites (Taleo, iCIMS, Eightfold, Oracle, their own
-custom pages) can't be read automatically.
+recruitee, personio, bamboohr. The `slug` is the company's name in that site's
+link, e.g. `jobs.ashbyhq.com/`**`examplespace`**. Companies on other job sites
+(Workday, their own custom pages) can't be read automatically.
 
 ## Changing what it keeps
 

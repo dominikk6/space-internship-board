@@ -2,10 +2,8 @@
 """Space internship job board.
 
 Builds a list of engineering internships at the space startups in the
-Space Bandits dataset (https://www.spacebandits.io/data) plus the companies
-in data/extra_companies.csv, filtered to the US and Western Europe.
-Supported job sites: Greenhouse, Lever, Ashby, Workable, SmartRecruiters,
-Recruitee, Personio, BambooHR and Workday.
+Space Bandits dataset (https://www.spacebandits.io/data), filtered to the
+US and Western Europe.
 
 Commands:
   python board.py detect   # find each company's job site (ATS) -> data/ats_map.csv
@@ -51,21 +49,6 @@ def get(url, **kw):
                 continue
             return r
         except requests.RequestException:
-            time.sleep(2 * (attempt + 1))
-    return None
-
-
-def post_json(url, payload):
-    """POST JSON with two retries. Returns parsed JSON or None."""
-    for attempt in range(3):
-        try:
-            r = S.post(url, json=payload, timeout=TIMEOUT,
-                       headers={"Accept": "application/json", "Content-Type": "application/json"})
-            if r.status_code == 429:
-                time.sleep(5 * (attempt + 1))
-                continue
-            return r.json() if r.ok else None
-        except (requests.RequestException, ValueError):
             time.sleep(2 * (attempt + 1))
     return None
 
@@ -120,26 +103,7 @@ ATS_PATTERNS = [
     ("personio", r"([A-Za-z0-9-]+)\.jobs\.personio\.(?:de|com)"),
     ("bamboohr", r"([A-Za-z0-9-]+)\.bamboohr\.com"),
 ]
-# Workday boards are stored as one slug "host|tenant|site", e.g.
-# "boeing.wd1.myworkdayjobs.com|boeing|EXTERNAL_CAREERS".
-WORKDAY_PATTERNS = [
-    re.compile(r"([a-z0-9-]+)\.(wd\d+)\.myworkdayjobs\.com/(?:[a-z]{2}-[A-Z]{2}/)?([A-Za-z0-9_-]+)", re.I),
-    re.compile(r"(wd\d+)\.myworkdaysite\.com/(?:[a-z]{2}-[A-Z]{2}/)?recruiting/([A-Za-z0-9_-]+)/([A-Za-z0-9_-]+)", re.I),
-]
-WORKDAY_SKIP_SITES = {"wday", "job", "details", "login", "apply", "recruiting", "userhome"}
 SKIP_SLUGS = {"embed", "api", "www", "jobs", "careers", "static", "assets", "v1", "boards"}
-
-
-def find_workday(text):
-    for m in WORKDAY_PATTERNS[0].finditer(text):
-        tenant, wd, site = m.group(1).lower(), m.group(2).lower(), m.group(3)
-        if site.lower() not in WORKDAY_SKIP_SITES:
-            return "workday", f"{tenant}.{wd}.myworkdayjobs.com|{tenant}|{site}"
-    for m in WORKDAY_PATTERNS[1].finditer(text):
-        wd, tenant, site = m.group(1).lower(), m.group(2), m.group(3)
-        if site.lower() not in WORKDAY_SKIP_SITES:
-            return "workday", f"{wd}.myworkdaysite.com|{tenant}|{site}"
-    return None
 
 
 def find_ats_in_text(text):
@@ -148,7 +112,7 @@ def find_ats_in_text(text):
             slug = m.group(1).strip("/").split("?")[0]
             if slug and slug.lower() not in SKIP_SLUGS:
                 return ats, slug
-    return find_workday(text)
+    return None
 
 
 def careers_links(base, text):
@@ -264,64 +228,6 @@ def cmd_detect(recheck_days=30):
 
 # ---------------------------------------------------------------- fetching jobs
 
-WORKDAY_SEARCHES = ("intern", "internship", "co-op")
-WORKDAY_MAX_PAGES = 15  # 20 jobs per page per search term
-
-
-def workday_posted(text):
-    """Turn Workday's 'Posted 3 Days Ago' into an ISO date ('' if unknown)."""
-    t = (text or "").lower()
-    today = dt.date.today()
-    if "today" in t:
-        return today.isoformat()
-    if "yesterday" in t:
-        return (today - dt.timedelta(days=1)).isoformat()
-    m = re.search(r"(\d+)\+?\s*days?", t)
-    if m:
-        return (today - dt.timedelta(days=int(m.group(1)))).isoformat()
-    return ""
-
-
-def fetch_workday(slug):
-    host, tenant, site = slug.split("|")
-    api = f"https://{host}/wday/cxs/{tenant}/{site}"
-    public = f"https://{host}/{site}" if "myworkdayjobs" in host else f"https://{host}/recruiting/{tenant}/{site}"
-    found = {}
-    for term in WORKDAY_SEARCHES:
-        for page in range(WORKDAY_MAX_PAGES):
-            data = post_json(f"{api}/jobs", {"appliedFacets": {}, "limit": 20,
-                                             "offset": page * 20, "searchText": term})
-            if data is None:
-                if page == 0 and term == WORKDAY_SEARCHES[0]:
-                    raise RuntimeError("Workday board did not answer")
-                break
-            posts = data.get("jobPostings") or []
-            for j in posts:
-                path = j.get("externalPath") or ""
-                if path and path not in found:
-                    found[path] = j
-            if len(posts) < 20 or (page + 1) * 20 >= (data.get("total") or 0):
-                break
-            time.sleep(0.3)
-    jobs = []
-    for path, j in found.items():
-        title = j.get("title", "")
-        loc = j.get("locationsText", "") or ""
-        # "3 Locations": look up the real list, but only for likely internships.
-        if re.fullmatch(r"\d+\s+Locations?", loc.strip(), re.I) and has_word(title, CFG["internship_keywords"]):
-            r = get(f"{api}{path}", headers={"Accept": "application/json"})
-            try:
-                info = (r.json() or {}).get("jobPostingInfo", {}) if r is not None and r.ok else {}
-            except ValueError:
-                info = {}
-            locs = [info.get("location", "")] + list(info.get("additionalLocations") or [])
-            loc = "; ".join(l for l in locs if l) or ""
-        req = (j.get("bulletFields") or [path.rsplit("_", 1)[-1]])[0]
-        jobs.append({"id": f"wd-{tenant}-{req}", "title": title, "location": loc,
-                     "url": public + path, "posted": workday_posted(j.get("postedOn", ""))})
-    return jobs
-
-
 def strip_html(s):
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s or ""))).strip()
 
@@ -329,8 +235,6 @@ def strip_html(s):
 def fetch_company(ats, slug):
     """Return a list of dicts: id, title, location, url, posted (ISO date or '')."""
     jobs = []
-    if ats == "workday":
-        return fetch_workday(slug)
     if ats == "greenhouse":
         r = get(f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs")
         for j in (r.json().get("jobs", []) if r is not None and r.ok else []):
@@ -454,13 +358,11 @@ def location_ok(loc):
 def cmd_fetch():
     companies = {c["name"]: c for c in load_companies()}
     rows = [r for r in read_csv(ATS_MAP) if r.get("ats") and r["name"] in companies]
-    # Overrides replace the detected board; a company may have several override rows.
-    overrides = [o for o in read_csv(OVERRIDES) if o.get("name") in companies]
-    overridden = {o["name"] for o in overrides}
-    rows = [r for r in rows if r["name"] not in overridden]
-    for o in overrides:
-        if o.get("ats") and o.get("slug"):
-            rows.append({"name": o["name"], "ats": o["ats"].strip(), "slug": o["slug"].strip()})
+    for o in read_csv(OVERRIDES):
+        if o.get("name") in companies:
+            rows = [r for r in rows if r["name"] != o["name"]]
+            if o.get("ats") and o.get("slug"):
+                rows.append({"name": o["name"], "ats": o["ats"].strip(), "slug": o["slug"].strip()})
     state = json.load(open(STATE, encoding="utf-8")) if os.path.exists(STATE) else {"jobs": {}}
     seen_now = set()
     failures = []
