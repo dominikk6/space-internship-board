@@ -1,10 +1,9 @@
 first_seen,posted,company,title,location,country,url,id
 2026-12-22,2026-12-22,Rocket Factory Augsburg,Intern (m/f/d) Avionics Test,"Augsburg, Bavaria, Germany",Germany,https://job-boards.eu.greenhouse.io/rocketfactoryaugsburgag/jobs/5087221101,gh-5087221101
 2026-12-22,2026-12-21,Lucid Motors,AME Intern - Logistics Engineering,"Phoenix, AZ",United States,https://lucidmotors.com/careers/search/5290811007?gh_jid=5290811007,gh-5290811007
-2026-12-22,2026-12-18,Lucid Motors,AME Intern - Powertrain,"Phoenix, AZ",United States,https://lucidmotors.com/careers/search/5290822007?gh_jid=5290822007,gh-5290822007
 2026-12-22,2026-12-18,Lucid Motors,AME Intern - Vehicle ExT,"Phoenix, AZ",United States,https://lucidmotors.com/careers/search/5290820007?gh_jid=5290820007,gh-5290820007
+2026-12-22,2026-12-18,Lucid Motors,AME Intern - Powertrain,"Phoenix, AZ",United States,https://lucidmotors.com/careers/search/5290822007?gh_jid=5290822007,gh-5290822007
 2026-12-18,2026-12-17,The Exploration Company,Internship- Mission Analysis and Adaptation of Space Vehicles for Cryogenic In-Space Refueling [In-Orbit Cryo Systems],Luxembourg,Germany,https://jobs.ashbyhq.com/the-exploration-company/57ad3844-0bc2-4884-90c3-29893feb3995,ab-57ad3844-0bc2-4884-90c3-29893feb3995
-2026-12-17,2026-12-16,Aetherflux,"Intern, Launch & Satellite 2027","Kent, Washington",United States,https://jobs.ashbyhq.com/cowboyspace/a2d4e530-7852-4374-8094-991595a82bad,ab-a2d4e530-7852-4374-8094-991595a82bad
 2026-12-17,2026-12-16,Figure AI,Test Automation Intern [Summer 2027],"San Jose, CA",United States,https://job-boards.greenhouse.io/figureai/jobs/4736958006,gh-4736958006
 2026-12-16,2026-12-16,Anduril Industries,2027 Product Sourcing Engineer Intern,"Bellevue, Washington, United States; Costa Mesa, California, United States",United States,https://boards.greenhouse.io/andurilindustries/jobs/5296461007?gh_jid=5296461007,gh-5296461007
 2026-12-16,2026-12-15,Skydio,Camera Systems Engineering Intern - Summer 2027,"San Mateo, California, United States",United States,https://jobs.ashbyhq.com/skydio/d0434556-f668-45f5-a20f-8cebc9565a52,ab-d0434556-f668-45f5-a20f-8cebc9565a52
@@ -15,8 +14,8 @@ first_seen,posted,company,title,location,country,url,id
 2026-12-16,2026-12-09,Rocket Factory Augsburg,Intern (f/m/d) Flight Termination System Test and Hardware,"Augsburg, Bavaria, Germany",Germany,https://job-boards.eu.greenhouse.io/rocketfactoryaugsburgag/jobs/5073574101,gh-5073574101
 2026-12-16,2026-12-09,Rocket Factory Augsburg,Intern Range Tracking and Autonomous Flight Safety (m/f/d),"Augsburg, Bavaria, Germany",Germany,https://job-boards.eu.greenhouse.io/rocketfactoryaugsburgag/jobs/5073650101,gh-5073650101
 2026-12-17,2026-12-08,Lucid Motors,"Intern, Supplier Industrialization Engineer, Summer 2027","Southfield, MI",United States,https://lucidmotors.com/careers/search/5321001007?gh_jid=5321001007,gh-5321001007
-2026-12-17,2026-12-08,Zoox,"UX Researcher Intern, Rider Experience [Summer 2027]","Foster City, CA",United States,https://jobs.lever.co/zoox/0bb7b3e0-d003-4c08-a00e-c21f6a697c6d,lv-0bb7b3e0-d003-4c08-a00e-c21f6a697c6d
 2026-12-22,2026-12-08,Planet,"Intern, Engineering Program Management","San Francisco, CA",United States,https://job-boards.greenhouse.io/planetlabs/jobs/8458771,gh-8458771
+2026-12-17,2026-12-08,Zoox,"UX Researcher Intern, Rider Experience [Summer 2027]","Foster City, CA",United States,https://jobs.lever.co/zoox/0bb7b3e0-d003-4c08-a00e-c21f6a697c6d,lv-0bb7b3e0-d003-4c08-a00e-c21f6a697c6d
 2026-12-16,2026-12-03,Starfish Space,"Guidance, Navigation and Control (GNC) Engineering Intern","Tukwila, Washington",United States,https://jobs.ashbyhq.com/starfish-space-inc/0ec96f1b-710f-4109-b08a-028defb755fe,ab-0ec96f1b-710f-4109-b08a-028defb755fe
 2026-12-16,2026-12-03,Starfish Space,Mechanical Engineering Intern,"Tukwila, Washington",United States,https://jobs.ashbyhq.com/starfish-space-inc/9b4ba138-abe7-44a4-90e9-50fab227bd9d,ab-9b4ba138-abe7-44a4-90e9-50fab227bd9d
 2026-12-16,2026-12-03,Starfish Space,Satellite Systems Engineering Intern,"Tukwila, Washington",United States,https://jobs.ashbyhq.com/starfish-space-inc/d91ac652-3fc0-4aa2-8ea2-0b92b7ef1a8d,ab-d91ac652-3fc0-4aa2-8ea2-0b92b7ef1a8d
@@ -129,7 +128,6 @@ first_seen,posted,company,title,location,country,url,id
 2026-12-16,2026-09-16,Rocket Lab,Propulsion Analyst Intern Summer 2027,"Long Beach, CA",United States,https://job-boards.greenhouse.io/rocketlab/jobs/7986820003,gh-7986820003
 2026-12-16,2026-09-16,Rocket Lab,Manufacturing Engineering Intern Summer 2027,"Middle River, MD",United States,https://job-boards.greenhouse.io/rocketlab/jobs/7988835003,gh-7988835003
 2026-12-16,2026-09-16,Rocket Lab,Mechanical Engineering Intern Summer 2027,"Silver Spring, MD",United States,https://job-boards.greenhouse.io/rocketlab/jobs/7989904003,gh-7989904003
-2026-12-16,2026-09-10,The Exploration Company,Internship - Radiation Testing of Electronic Components and Test Automation,"Munich, Germany",Germany,https://jobs.ashbyhq.com/the-exploration-company/c0bd5a1e-0150-417f-9e83-afa9494d2357,ab-c0bd5a1e-0150-417f-9e83-afa9494d2357
 2026-12-17,2026-09-10,Quantinuum,PIC Design Intern - 995,"US Broomfield, CO",United States,https://jobs.eu.lever.co/quantinuum/ef4b4db2-4ce1-47f5-bfd1-12dfc8a90107,lv-ef4b4db2-4ce1-47f5-bfd1-12dfc8a90107
 2026-12-17,2026-09-09,Saronic,Manufacturing Engineer Intern (Summer 2027),"Franklin, LA; Austin, TX",United States,https://jobs.ashbyhq.com/saronic/2b037fca-754c-4077-b224-eb35cf2b2b97,ab-2b037fca-754c-4077-b224-eb35cf2b2b97
 2026-12-16,2026-09-09,Apex,Avionics Test Engineering Internship (Summer 2027),Los Angeles,United States,https://jobs.ashbyhq.com/apex-technology-inc/aea24b77-7673-4478-83af-4f16f5337673,ab-aea24b77-7673-4478-83af-4f16f5337673
@@ -138,7 +136,6 @@ first_seen,posted,company,title,location,country,url,id
 2026-12-16,2026-09-09,Rocket Lab,Fluid Component Intern Summer 2027,"Long Beach, CA",United States,https://job-boards.greenhouse.io/rocketlab/jobs/7990365003,gh-7990365003
 2026-12-16,2026-09-08,Hermeus,Flight Operations & Airworthiness Engineering Intern - Summer/Fall 2027,"Atlanta, GA",United States,https://jobs.lever.co/hermeus/944918b0-17ca-46ec-9413-5acd7086addf,lv-944918b0-17ca-46ec-9413-5acd7086addf
 2026-12-16,2026-09-08,Hermeus,Test and Operations Engineering Intern - Spring/Summer 2027,"Los Angeles, CA",United States,https://jobs.lever.co/hermeus/d40446ee-40a9-4bb0-a3a8-a4a189b74630,lv-d40446ee-40a9-4bb0-a3a8-a4a189b74630
-2026-12-16,2026-09-04,Skydio,Flight Test Intern - Summer 2027,"San Mateo, California, United States",United States,https://jobs.ashbyhq.com/skydio/3eb06d6e-b6f0-4814-a80a-f1c43075873b,ab-3eb06d6e-b6f0-4814-a80a-f1c43075873b
 2026-12-16,2026-09-04,Skydio,Product Design Engineer Intern,"San Mateo, California, United States",United States,https://jobs.ashbyhq.com/skydio/e541e878-567c-4c03-add8-baf19c63418f,ab-e541e878-567c-4c03-add8-baf19c63418f
 2026-12-16,2026-09-04,Gravitics,Mechanical Engineering Intern (2027),Greater Seattle Area,United States,https://job-boards.greenhouse.io/graviticsinc/jobs/4396521009,gh-4396521009
 2026-12-16,2026-09-03,The Exploration Company,Summer 2027 Internship (Engineering),Houston,Germany,https://jobs.ashbyhq.com/the-exploration-company/2493c3ce-e861-4a66-97a1-df97ff016cd4,ab-2493c3ce-e861-4a66-97a1-df97ff016cd4
