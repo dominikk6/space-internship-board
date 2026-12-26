@@ -1,6 +1,6 @@
 # Aerospace & Hard-Tech Engineering Internships (US + Western Europe)
 
-Updated 2026-12-25 UTC. 170 open internships from 115 company job boards.
+Updated 2026-12-26 UTC. 170 open internships from 115 company job boards.
 Jobs marked NEW were posted in the last 7 days (by the company's posted date; when a job site gives no date, the day this board first saw it).
 
 | | Company | Role | Location | Posted | First seen |
@@ -8,8 +8,8 @@ Jobs marked NEW were posted in the last 7 days (by the company's posted date; wh
 | NEW | Commonwealth Fusion Systems | [Intern - Fusion Technology Commercialization - Summer 2027](https://jobs.lever.co/cfsenergy/51746042-0fec-4a04-844e-0eb575a42e9a) | Milpitas, CA | 2026-12-23 | 2026-12-24 |
 | NEW | Rocket Factory Augsburg | [Intern (m/f/d) Avionics Test](https://job-boards.eu.greenhouse.io/rocketfactoryaugsburgag/jobs/5087221101) | Augsburg, Bavaria, Germany | 2026-12-22 | 2026-12-22 |
 | NEW | Lucid Motors | [AME Intern - Logistics Engineering](https://lucidmotors.com/careers/search/5290811007?gh_jid=5290811007) | Phoenix, AZ | 2026-12-21 | 2026-12-22 |
-| NEW | Lucid Motors | [AME Intern - Vehicle ExT](https://lucidmotors.com/careers/search/5290820007?gh_jid=5290820007) | Phoenix, AZ | 2026-12-18 | 2026-12-22 |
-| NEW | Lucid Motors | [AME Intern - Powertrain](https://lucidmotors.com/careers/search/5290822007?gh_jid=5290822007) | Phoenix, AZ | 2026-12-18 | 2026-12-22 |
+|  | Lucid Motors | [AME Intern - Vehicle ExT](https://lucidmotors.com/careers/search/5290820007?gh_jid=5290820007) | Phoenix, AZ | 2026-12-18 | 2026-12-22 |
+|  | Lucid Motors | [AME Intern - Powertrain](https://lucidmotors.com/careers/search/5290822007?gh_jid=5290822007) | Phoenix, AZ | 2026-12-18 | 2026-12-22 |
 |  | The Exploration Company | [Internship- Mission Analysis and Adaptation of Space Vehicles for Cryogenic In-Space Refueling [In-Orbit Cryo Systems]](https://jobs.ashbyhq.com/the-exploration-company/57ad3844-0bc2-4884-90c3-29893feb3995) | Luxembourg | 2026-12-17 | 2026-12-18 |
 |  | Figure AI | [Test Automation Intern [Summer 2027]](https://job-boards.greenhouse.io/figureai/jobs/4736958006) | San Jose, CA | 2026-12-16 | 2026-12-17 |
 |  | Anduril Industries | [2027 Product Sourcing Engineer Intern](https://boards.greenhouse.io/andurilindustries/jobs/5296461007?gh_jid=5296461007) | Bellevue, Washington, United States; Costa Mesa, California, United States | 2026-12-16 | 2026-12-16 |
