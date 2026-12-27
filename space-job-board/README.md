@@ -1,6 +1,6 @@
 # Aerospace & Hard-Tech Engineering Internships (US + Western Europe)
 
-Updated 2026-12-26 UTC. 170 open internships from 115 company job boards.
+Updated 2026-12-27 UTC. 170 open internships from 115 company job boards.
 Jobs marked NEW were posted in the last 7 days (by the company's posted date; when a job site gives no date, the day this board first saw it).
 
 | | Company | Role | Location | Posted | First seen |
