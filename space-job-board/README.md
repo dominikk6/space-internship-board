@@ -1,13 +1,14 @@
 # Aerospace & Hard-Tech Engineering Internships (US + Western Europe)
 
-Updated 2026-12-28 UTC. 170 open internships from 115 company job boards.
+Updated 2026-12-29 UTC. 166 open internships from 115 company job boards.
 Jobs marked NEW were posted in the last 7 days (by the company's posted date; when a job site gives no date, the day this board first saw it).
 
 | | Company | Role | Location | Posted | First seen |
 |---|---|---|---|---|---|
+| NEW | Vast | [Space Food Systems Intern](https://boards.greenhouse.io/vast/jobs/4738248006?gh_jid=4738248006) | Long Beach, California, United States | 2026-12-28 | 2026-12-29 |
 | NEW | Commonwealth Fusion Systems | [Intern - Fusion Technology Commercialization - Summer 2027](https://jobs.lever.co/cfsenergy/51746042-0fec-4a04-844e-0eb575a42e9a) | Milpitas, CA | 2026-12-23 | 2026-12-24 |
 | NEW | Rocket Factory Augsburg | [Intern (m/f/d) Avionics Test](https://job-boards.eu.greenhouse.io/rocketfactoryaugsburgag/jobs/5087221101) | Augsburg, Bavaria, Germany | 2026-12-22 | 2026-12-22 |
-| NEW | Lucid Motors | [AME Intern - Logistics Engineering](https://lucidmotors.com/careers/search/5290811007?gh_jid=5290811007) | Phoenix, AZ | 2026-12-21 | 2026-12-22 |
+|  | Lucid Motors | [AME Intern - Logistics Engineering](https://lucidmotors.com/careers/search/5290811007?gh_jid=5290811007) | Phoenix, AZ | 2026-12-21 | 2026-12-22 |
 |  | Lucid Motors | [AME Intern - Vehicle ExT](https://lucidmotors.com/careers/search/5290820007?gh_jid=5290820007) | Phoenix, AZ | 2026-12-18 | 2026-12-22 |
 |  | Lucid Motors | [AME Intern - Powertrain](https://lucidmotors.com/careers/search/5290822007?gh_jid=5290822007) | Phoenix, AZ | 2026-12-18 | 2026-12-22 |
 |  | The Exploration Company | [Internship- Mission Analysis and Adaptation of Space Vehicles for Cryogenic In-Space Refueling [In-Orbit Cryo Systems]](https://jobs.ashbyhq.com/the-exploration-company/57ad3844-0bc2-4884-90c3-29893feb3995) | Luxembourg | 2026-12-17 | 2026-12-18 |
@@ -39,7 +40,6 @@ Jobs marked NEW were posted in the last 7 days (by the company's posted date; wh
 |  | Lucid Motors | [Intern, Exterior Design, Summer 2027](https://lucidmotors.com/careers/search/5290848007?gh_jid=5290848007) | Newark, CA | 2026-11-20 | 2026-12-17 |
 |  | Lucid Motors | [Intern, Vehicle Motion Controls Engineer, Summer 2027](https://lucidmotors.com/careers/search/5290899007?gh_jid=5290899007) | Newark, CA | 2026-11-20 | 2026-12-17 |
 |  | Lucid Motors | [Intern, AI/ML, Vehicle Infotainment, Summer 2027](https://lucidmotors.com/careers/search/5290923007?gh_jid=5290923007) | Newark, CA | 2026-11-20 | 2026-12-17 |
-|  | Muon Space | [Harness Design Co-Op](https://job-boards.greenhouse.io/muonspace/jobs/5304452007) | San Jose, CA | 2026-11-20 | 2026-12-16 |
 |  | Lucid Motors | [Intern, ADAS Systems, Summer 2027](https://lucidmotors.com/careers/search/5290790007?gh_jid=5290790007) | Newark, CA | 2026-11-19 | 2026-12-17 |
 |  | Lucid Motors | [Intern, Simulation & Virtualization Engineer, Summer 2027](https://lucidmotors.com/careers/search/5290915007?gh_jid=5290915007) | Newark, CA | 2026-11-19 | 2026-12-17 |
 |  | Lucid Motors | [Intern, OTA Test and Validation Automation, Summer 2027](https://lucidmotors.com/careers/search/5290917007?gh_jid=5290917007) | Newark, CA | 2026-11-19 | 2026-12-17 |
@@ -51,7 +51,6 @@ Jobs marked NEW were posted in the last 7 days (by the company's posted date; wh
 |  | Reliable Robotics | [Displays Engineer Intern (Summer 2027)](https://jobs.ashbyhq.com/reliable-robotics/6112c488-7072-4ce3-8c0f-645faa0e7cf9) | Mountain View, CA | 2026-11-16 | 2026-12-16 |
 |  | Anduril Industries | [2027 Mission Operations Engineer Intern](https://boards.greenhouse.io/andurilindustries/jobs/5297134007?gh_jid=5297134007) | Honolulu, Hawaii, United States; Washington, District of Columbia, United States | 2026-11-16 | 2026-12-16 |
 |  | Reliable Robotics | [Hardware Test Engineering Intern (Summer 2027)](https://jobs.ashbyhq.com/reliable-robotics/0af72d5a-87b7-49a1-b49e-424d28758c9e) | Mountain View, CA | 2026-11-13 | 2026-12-16 |
-|  | Reliable Robotics | [Flight Simulation Engineering Intern (Summer 2027)](https://jobs.ashbyhq.com/reliable-robotics/0cd44e07-169f-4664-bf31-cded94b93deb) | Mountain View, CA | 2026-11-13 | 2026-12-16 |
 |  | Reliable Robotics | [Manufacturing Engineering Intern (Summer 2027)](https://jobs.ashbyhq.com/reliable-robotics/1085bdf8-f023-4cf6-90ed-93a2f4f6ded8) | Mountain View, CA | 2026-11-13 | 2026-12-16 |
 |  | Reliable Robotics | [Flight Test Integration Engineer Intern (Summer 2027)](https://jobs.ashbyhq.com/reliable-robotics/1d020651-71bb-4e47-baa6-2286dc780d96) | Mountain View, CA | 2026-11-13 | 2026-12-16 |
 |  | Reliable Robotics | [Flight Guidance Intern (Summer 2027)](https://jobs.ashbyhq.com/reliable-robotics/3df94176-256f-49be-af9a-c9a8d1d1f5e4) | Mountain View, CA | 2026-11-13 | 2026-12-16 |
@@ -77,7 +76,6 @@ Jobs marked NEW were posted in the last 7 days (by the company's posted date; wh
 |  | Zoox | [Hardware Engineer Intern, Vehicle Development [Summer 2027]](https://jobs.lever.co/zoox/0accbf9e-9b09-4733-b495-fb6dce13ba62) | Foster City, CA | 2026-11-02 | 2026-12-17 |
 |  | Zoox | [Hardware Engineer Intern, Vehicle Systems [Summer 2027]](https://jobs.lever.co/zoox/0c32245b-f51d-40d2-8e57-a0be1b744c5b) | Foster City, CA | 2026-11-02 | 2026-12-17 |
 |  | Zoox | [Hardware Engineer Intern, Manufacturing Operations [Summer 2027]](https://jobs.lever.co/zoox/53f5297a-fe30-4e1e-ab1c-96db5b23eded) | Foster City, CA | 2026-11-02 | 2026-12-17 |
-|  | Commonwealth Fusion Systems | [Intern - Structural Engineer - Summer 2027](https://jobs.lever.co/cfsenergy/faa295da-2f67-41af-88aa-516f118e38e3) | Devens, MA | 2026-10-30 | 2026-12-17 |
 |  | Skydio | [Autonomy Engineer Intern, Simulation & Robotics, 2027 (Zurich)](https://jobs.ashbyhq.com/skydio/05f020b1-9023-49c5-bac4-42dbd8552d3a) | Zurich, Switzerland | 2026-10-26 | 2026-12-16 |
 |  | Skydio | [Manufacturing Intern - Summer 2027](https://jobs.ashbyhq.com/skydio/8f4f62b0-a2ea-498d-b78f-6f661b724a3c) | Hayward, California, United States | 2026-10-26 | 2026-12-16 |
 |  | Skydio | [Autonomy Engineer Intern, Reinforcement Learning, 2027 (Zurich)](https://jobs.ashbyhq.com/skydio/bdf927bf-8ec0-4bf4-9145-8211db836b6a) | Zurich, Switzerland | 2026-10-26 | 2026-12-16 |
@@ -94,7 +92,6 @@ Jobs marked NEW were posted in the last 7 days (by the company's posted date; wh
 |  | Inversion Space | [Mechanical Engineer - Summer Internship 2027](https://job-boards.greenhouse.io/inversionspace/jobs/4743740005) | Playa Vista, California, United States | 2026-10-14 | 2026-12-16 |
 |  | Inversion Space | [Manufacturing Engineer - Summer Internship 2027](https://job-boards.greenhouse.io/inversionspace/jobs/4743748005) | Playa Vista, California, United States | 2026-10-14 | 2026-12-16 |
 |  | Anduril Industries | [2027 Flight Test Engineer Intern](https://boards.greenhouse.io/andurilindustries/jobs/5257709007?gh_jid=5257709007) | Costa Mesa, California, United States | 2026-10-14 | 2026-12-16 |
-|  | Apex | [Mission Integration Engineer Internship (Spring or Summer 2027)](https://jobs.ashbyhq.com/apex-technology-inc/be3c0535-d2e8-4129-855d-c79b23c0c68e) | Los Angeles | 2026-10-13 | 2026-12-16 |
 |  | Muon Space | [Spacecraft Test Engineering Intern (Summer 2027)](https://job-boards.greenhouse.io/muonspace/jobs/5256288007) | San Jose, CA | 2026-10-13 | 2026-12-16 |
 |  | Anduril Industries | [2027 Product Designer Intern](https://boards.greenhouse.io/andurilindustries/jobs/5265097007?gh_jid=5265097007) | Costa Mesa, California, United States | 2026-10-13 | 2026-12-16 |
 |  | Wing | [Aerodynamics Engineering Intern, Summer 2027](https://wing.com/careers/8872473002?gh_jid=8872473002) | Palo Alto, California | 2026-10-13 | 2026-12-16 |
@@ -133,7 +130,6 @@ Jobs marked NEW were posted in the last 7 days (by the company's posted date; wh
 |  | Rocket Lab | [Mechanical Engineering Intern Summer 2027](https://job-boards.greenhouse.io/rocketlab/jobs/7989904003) | Silver Spring, MD | 2026-09-16 | 2026-12-16 |
 |  | Quantinuum | [PIC Design Intern - 995](https://jobs.eu.lever.co/quantinuum/ef4b4db2-4ce1-47f5-bfd1-12dfc8a90107) | US Broomfield, CO | 2026-09-10 | 2026-12-17 |
 |  | Saronic | [Manufacturing Engineer Intern (Summer 2027)](https://jobs.ashbyhq.com/saronic/2b037fca-754c-4077-b224-eb35cf2b2b97) | Franklin, LA; Austin, TX | 2026-09-09 | 2026-12-17 |
-|  | Apex | [Avionics Test Engineering Internship (Summer 2027)](https://jobs.ashbyhq.com/apex-technology-inc/aea24b77-7673-4478-83af-4f16f5337673) | Los Angeles | 2026-09-09 | 2026-12-16 |
 |  | Saronic | [Mechanical Engineer Intern (Summer 2027)](https://jobs.ashbyhq.com/saronic/f52ae6eb-7eba-4c64-97c7-57e2a234e088) | Austin, TX | 2026-09-09 | 2026-12-17 |
 |  | Rocket Lab | [Additive Manufacturing Intern Summer 2027](https://job-boards.greenhouse.io/rocketlab/jobs/7984600003) | Long Beach, CA | 2026-09-09 | 2026-12-16 |
 |  | Rocket Lab | [Fluid Component Intern Summer 2027](https://job-boards.greenhouse.io/rocketlab/jobs/7990365003) | Long Beach, CA | 2026-09-09 | 2026-12-16 |
