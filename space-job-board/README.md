@@ -1,13 +1,15 @@
 # Aerospace & Hard-Tech Engineering Internships (US + Western Europe)
 
-Updated 2026-12-29 UTC. 166 open internships from 115 company job boards.
+Updated 2026-12-30 UTC. 166 open internships from 115 company job boards.
 Jobs marked NEW were posted in the last 7 days (by the company's posted date; when a job site gives no date, the day this board first saw it).
 
 | | Company | Role | Location | Posted | First seen |
 |---|---|---|---|---|---|
+| NEW | Quantum Space | [Propulsion Engineering Intern](https://job-boards.greenhouse.io/quantumspacellc/jobs/4571774009) | Rockville, MD or Hawthorne, CA  | 2026-12-29 | 2026-12-30 |
+| NEW | Commonwealth Fusion Systems | [Intern - Microwave Engineer - Summer 2027](https://jobs.lever.co/cfsenergy/8a8ad837-3770-444f-8c5b-ae2cf883da77) | Devens, MA | 2026-12-29 | 2026-12-30 |
 | NEW | Vast | [Space Food Systems Intern](https://boards.greenhouse.io/vast/jobs/4738248006?gh_jid=4738248006) | Long Beach, California, United States | 2026-12-28 | 2026-12-29 |
 | NEW | Commonwealth Fusion Systems | [Intern - Fusion Technology Commercialization - Summer 2027](https://jobs.lever.co/cfsenergy/51746042-0fec-4a04-844e-0eb575a42e9a) | Milpitas, CA | 2026-12-23 | 2026-12-24 |
-| NEW | Rocket Factory Augsburg | [Intern (m/f/d) Avionics Test](https://job-boards.eu.greenhouse.io/rocketfactoryaugsburgag/jobs/5087221101) | Augsburg, Bavaria, Germany | 2026-12-22 | 2026-12-22 |
+|  | Rocket Factory Augsburg | [Intern (m/f/d) Avionics Test](https://job-boards.eu.greenhouse.io/rocketfactoryaugsburgag/jobs/5087221101) | Augsburg, Bavaria, Germany | 2026-12-22 | 2026-12-22 |
 |  | Lucid Motors | [AME Intern - Logistics Engineering](https://lucidmotors.com/careers/search/5290811007?gh_jid=5290811007) | Phoenix, AZ | 2026-12-21 | 2026-12-22 |
 |  | Lucid Motors | [AME Intern - Vehicle ExT](https://lucidmotors.com/careers/search/5290820007?gh_jid=5290820007) | Phoenix, AZ | 2026-12-18 | 2026-12-22 |
 |  | Lucid Motors | [AME Intern - Powertrain](https://lucidmotors.com/careers/search/5290822007?gh_jid=5290822007) | Phoenix, AZ | 2026-12-18 | 2026-12-22 |
@@ -19,6 +21,7 @@ Jobs marked NEW were posted in the last 7 days (by the company's posted date; wh
 |  | Lucid Motors | [Intern, IT Applications Engineering, Summer 2027](https://lucidmotors.com/careers/search/5290760007?gh_jid=5290760007) | Newark, CA | 2026-12-15 | 2026-12-17 |
 |  | Skydio | [Wireless Hardware Engineer Intern - Summer 2027](https://jobs.ashbyhq.com/skydio/1ac972b1-8094-4765-8869-63e1c4d50dea) | San Mateo, California, United States | 2026-12-11 | 2026-12-16 |
 |  | Skydio | [Systems Engineering Intern](https://jobs.ashbyhq.com/skydio/33f1f123-8cec-4e6a-b125-e8831603a62a) | San Mateo, California, United States | 2026-12-11 | 2026-12-16 |
+|  | Hermeus | [Avionics Manufacturing Engineering Intern - Summer 2027](https://jobs.lever.co/hermeus/838b116b-4a15-4a9f-9f08-50f5d4d02246) | Atlanta, GA | 2026-12-10 | 2026-12-30 |
 |  | Rocket Factory Augsburg | [Intern (f/m/d) Flight Termination System Test and Hardware](https://job-boards.eu.greenhouse.io/rocketfactoryaugsburgag/jobs/5073574101) | Augsburg, Bavaria, Germany | 2026-12-09 | 2026-12-16 |
 |  | Rocket Factory Augsburg | [Intern Range Tracking and Autonomous Flight Safety (m/f/d)](https://job-boards.eu.greenhouse.io/rocketfactoryaugsburgag/jobs/5073650101) | Augsburg, Bavaria, Germany | 2026-12-09 | 2026-12-16 |
 |  | Lucid Motors | [Intern, Supplier Industrialization Engineer, Summer 2027](https://lucidmotors.com/careers/search/5321001007?gh_jid=5321001007) | Southfield, MI | 2026-12-08 | 2026-12-17 |
@@ -92,7 +95,6 @@ Jobs marked NEW were posted in the last 7 days (by the company's posted date; wh
 |  | Inversion Space | [Mechanical Engineer - Summer Internship 2027](https://job-boards.greenhouse.io/inversionspace/jobs/4743740005) | Playa Vista, California, United States | 2026-10-14 | 2026-12-16 |
 |  | Inversion Space | [Manufacturing Engineer - Summer Internship 2027](https://job-boards.greenhouse.io/inversionspace/jobs/4743748005) | Playa Vista, California, United States | 2026-10-14 | 2026-12-16 |
 |  | Anduril Industries | [2027 Flight Test Engineer Intern](https://boards.greenhouse.io/andurilindustries/jobs/5257709007?gh_jid=5257709007) | Costa Mesa, California, United States | 2026-10-14 | 2026-12-16 |
-|  | Muon Space | [Spacecraft Test Engineering Intern (Summer 2027)](https://job-boards.greenhouse.io/muonspace/jobs/5256288007) | San Jose, CA | 2026-10-13 | 2026-12-16 |
 |  | Anduril Industries | [2027 Product Designer Intern](https://boards.greenhouse.io/andurilindustries/jobs/5265097007?gh_jid=5265097007) | Costa Mesa, California, United States | 2026-10-13 | 2026-12-16 |
 |  | Wing | [Aerodynamics Engineering Intern, Summer 2027](https://wing.com/careers/8872473002?gh_jid=8872473002) | Palo Alto, California | 2026-10-13 | 2026-12-16 |
 |  | Anduril Industries | [2027 Quality & Test Engineer Intern](https://boards.greenhouse.io/andurilindustries/jobs/5257674007?gh_jid=5257674007) | Ashville, Ohio, United States; Costa Mesa, California, United States; Irvine, California, United States; Quonset, Rhode Island, United States; Santa Ana, California, United States | 2026-10-05 | 2026-12-16 |
@@ -133,18 +135,16 @@ Jobs marked NEW were posted in the last 7 days (by the company's posted date; wh
 |  | Saronic | [Mechanical Engineer Intern (Summer 2027)](https://jobs.ashbyhq.com/saronic/f52ae6eb-7eba-4c64-97c7-57e2a234e088) | Austin, TX | 2026-09-09 | 2026-12-17 |
 |  | Rocket Lab | [Additive Manufacturing Intern Summer 2027](https://job-boards.greenhouse.io/rocketlab/jobs/7984600003) | Long Beach, CA | 2026-09-09 | 2026-12-16 |
 |  | Rocket Lab | [Fluid Component Intern Summer 2027](https://job-boards.greenhouse.io/rocketlab/jobs/7990365003) | Long Beach, CA | 2026-09-09 | 2026-12-16 |
-|  | Hermeus | [Flight Operations & Airworthiness Engineering Intern - Summer/Fall 2027](https://jobs.lever.co/hermeus/944918b0-17ca-46ec-9413-5acd7086addf) | Atlanta, GA | 2026-09-08 | 2026-12-16 |
 |  | Hermeus | [Test and Operations Engineering Intern - Spring/Summer 2027](https://jobs.lever.co/hermeus/d40446ee-40a9-4bb0-a3a8-a4a189b74630) | Los Angeles, CA | 2026-09-08 | 2026-12-16 |
 |  | Skydio | [Product Design Engineer Intern](https://jobs.ashbyhq.com/skydio/e541e878-567c-4c03-add8-baf19c63418f) | San Mateo, California, United States | 2026-09-04 | 2026-12-16 |
 |  | Gravitics | [Mechanical Engineering Intern (2027)](https://job-boards.greenhouse.io/graviticsinc/jobs/4396521009) | Greater Seattle Area | 2026-09-04 | 2026-12-16 |
 |  | The Exploration Company | [Summer 2027 Internship (Engineering)](https://jobs.ashbyhq.com/the-exploration-company/2493c3ce-e861-4a66-97a1-df97ff016cd4) | Houston | 2026-09-03 | 2026-12-16 |
 |  | Skydio | [Autonomy Engineer Intern, Computer Vision / Deep Learning, 2027](https://jobs.ashbyhq.com/skydio/ae4a6f7d-a240-4fa2-8c8e-04cc906e4ef9) | San Mateo, California, United States | 2026-09-03 | 2026-12-16 |
-|  | Hermeus | [Mission Systems Engineering Intern - Spring/Summer 2027](https://jobs.lever.co/hermeus/9229aa88-f54d-4ecd-85ee-b31f53b4207d) | Atlanta, GA | 2026-09-03 | 2026-12-16 |
+|  | Hermeus | [Mission Systems Engineering Intern - Summer 2027](https://jobs.lever.co/hermeus/9229aa88-f54d-4ecd-85ee-b31f53b4207d) | Atlanta, GA | 2026-09-03 | 2026-12-16 |
 |  | Hadrian | [Robotics Engineer Intern](https://jobs.ashbyhq.com/hadrian-automation/02e33109-08c5-4db7-8881-67294c172584) | Los Angeles, CA; San Francisco Bay Area, CA | 2026-09-02 | 2026-12-16 |
-|  | Hermeus | [Manufacturing Engineering Intern - Spring/Summer 2027](https://jobs.lever.co/hermeus/1bdf3754-5649-4a50-913e-b05140cb004f) | Atlanta, GA | 2026-09-02 | 2026-12-16 |
+|  | Hermeus | [Manufacturing Engineering Intern - Summer 2027](https://jobs.lever.co/hermeus/1bdf3754-5649-4a50-913e-b05140cb004f) | Atlanta, GA | 2026-09-02 | 2026-12-16 |
 |  | Hermeus | [Manufacturing Engineering Intern - Summer/Fall 2027](https://jobs.lever.co/hermeus/5f6a6e79-9836-4c33-b40b-a2bb6c27bd06) | Los Angeles, CA | 2026-09-02 | 2026-12-16 |
-|  | Hermeus | [Structures Engineering Intern - Spring/Summer/Fall 2027](https://jobs.lever.co/hermeus/6b65768c-a8b2-4c77-8d5f-f407e32bb878) | Los Angeles, CA | 2026-09-02 | 2026-12-16 |
-|  | Hermeus | [Subsystem Test Engineering Intern - Spring/Summer 2027](https://jobs.lever.co/hermeus/643fd7b7-9015-43a1-aa2b-a54f117b403c) | Atlanta, GA | 2026-09-01 | 2026-12-16 |
+|  | Hermeus | [Subsystem Test Engineering Intern - Summer 2027](https://jobs.lever.co/hermeus/643fd7b7-9015-43a1-aa2b-a54f117b403c) | Atlanta, GA | 2026-09-01 | 2026-12-16 |
 |  | Rocket Factory Augsburg | [Intern (m/f/d) Systems Engineering](https://job-boards.eu.greenhouse.io/rocketfactoryaugsburgag/jobs/4953643101) | Augsburg, Bavaria, Germany | 2026-08-17 | 2026-12-16 |
 |  | Helsing | [AI Research Intern (PhD) – 3D Computer Vision](https://helsing.ai/jobs/4941957101?gh_jid=4941957101) | Barcelona; Berlin; London; Munich; Paris | 2026-07-30 | 2026-12-17 |
 |  | Kairos Power | [Civil Engineering Internship - Summer 2027](https://job-boards.greenhouse.io/kairospower/jobs/6123620004) | Alameda, CA, Albuquerque, NM or Oak Ridge TN  | 2026-07-23 | 2026-12-17 |
