@@ -1,14 +1,18 @@
 # Aerospace & Hard-Tech Engineering Internships (US + Western Europe)
 
-Updated 2026-12-30 UTC. 166 open internships from 115 company job boards.
+Updated 2026-12-31 UTC. 169 open internships from 115 company job boards.
 Jobs marked NEW were posted in the last 7 days (by the company's posted date; when a job site gives no date, the day this board first saw it).
 
 | | Company | Role | Location | Posted | First seen |
 |---|---|---|---|---|---|
+| NEW | Muon Space | [Product Management Intern-Information Systems (Summer 2027)](https://job-boards.greenhouse.io/muonspace/jobs/5341005007) | San Jose, CA | 2026-12-30 | 2026-12-31 |
+| NEW | Rocket Lab | [Information Systems Intern Summer 2027](https://job-boards.greenhouse.io/rocketlab/jobs/8237280003) | Albuquerque, NM | 2026-12-30 | 2026-12-31 |
+| NEW | Rocket Lab | [Spacecraft Operations Intern Summer 2027](https://job-boards.greenhouse.io/rocketlab/jobs/8246867003) | Long Beach, CA | 2026-12-30 | 2026-12-31 |
+| NEW | Rocket Lab | [Spacecraft Operations Intern Summer 2027](https://job-boards.greenhouse.io/rocketlab/jobs/8246878003) | Littleton, CO | 2026-12-30 | 2026-12-31 |
 | NEW | Quantum Space | [Propulsion Engineering Intern](https://job-boards.greenhouse.io/quantumspacellc/jobs/4571774009) | Rockville, MD or Hawthorne, CA  | 2026-12-29 | 2026-12-30 |
 | NEW | Commonwealth Fusion Systems | [Intern - Microwave Engineer - Summer 2027](https://jobs.lever.co/cfsenergy/8a8ad837-3770-444f-8c5b-ae2cf883da77) | Devens, MA | 2026-12-29 | 2026-12-30 |
 | NEW | Vast | [Space Food Systems Intern](https://boards.greenhouse.io/vast/jobs/4738248006?gh_jid=4738248006) | Long Beach, California, United States | 2026-12-28 | 2026-12-29 |
-| NEW | Commonwealth Fusion Systems | [Intern - Fusion Technology Commercialization - Summer 2027](https://jobs.lever.co/cfsenergy/51746042-0fec-4a04-844e-0eb575a42e9a) | Milpitas, CA | 2026-12-23 | 2026-12-24 |
+|  | Commonwealth Fusion Systems | [Intern - Fusion Technology Commercialization - Summer 2027](https://jobs.lever.co/cfsenergy/51746042-0fec-4a04-844e-0eb575a42e9a) | Milpitas, CA or Devens, MA | 2026-12-23 | 2026-12-24 |
 |  | Rocket Factory Augsburg | [Intern (m/f/d) Avionics Test](https://job-boards.eu.greenhouse.io/rocketfactoryaugsburgag/jobs/5087221101) | Augsburg, Bavaria, Germany | 2026-12-22 | 2026-12-22 |
 |  | Lucid Motors | [AME Intern - Logistics Engineering](https://lucidmotors.com/careers/search/5290811007?gh_jid=5290811007) | Phoenix, AZ | 2026-12-21 | 2026-12-22 |
 |  | Lucid Motors | [AME Intern - Vehicle ExT](https://lucidmotors.com/careers/search/5290820007?gh_jid=5290820007) | Phoenix, AZ | 2026-12-18 | 2026-12-22 |
@@ -124,7 +128,6 @@ Jobs marked NEW were posted in the last 7 days (by the company's posted date; wh
 |  | Rocket Lab | [Systems Engineering Intern Summer 2027](https://job-boards.greenhouse.io/rocketlab/jobs/7990138003) | Pasadena, CA | 2026-09-17 | 2026-12-16 |
 |  | Rocket Lab | [Systems Engineering Intern Summer 2027](https://job-boards.greenhouse.io/rocketlab/jobs/7990270003) | Tucson, AZ | 2026-09-17 | 2026-12-16 |
 |  | Rocket Lab | [Systems Engineering Intern Summer 2027](https://job-boards.greenhouse.io/rocketlab/jobs/7990272003) | Chantilly, VA | 2026-09-17 | 2026-12-16 |
-|  | Rocket Lab | [R&D Engineering Intern Summer 2027](https://job-boards.greenhouse.io/rocketlab/jobs/7996576003) | Albuquerque, NM | 2026-09-17 | 2026-12-16 |
 |  | Rocket Lab | [Manufacturing Engineering Intern Summer 2027](https://job-boards.greenhouse.io/rocketlab/jobs/7996623003) | Wallops Island, VA | 2026-09-17 | 2026-12-16 |
 |  | Rocket Lab | [Manufacturing Engineering Intern Summer 2027](https://job-boards.greenhouse.io/rocketlab/jobs/7984564003) | Long Beach, CA | 2026-09-16 | 2026-12-16 |
 |  | Rocket Lab | [Propulsion Analyst Intern Summer 2027](https://job-boards.greenhouse.io/rocketlab/jobs/7986820003) | Long Beach, CA | 2026-09-16 | 2026-12-16 |
